@@ -1,4 +1,4 @@
-myst-parser==5.1.0
+myst-parser==5.2.1
 shibuya==2026.7.12
 Sphinx==9.2.0
 sphinx-iconify==0.3.0
